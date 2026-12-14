@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/VornamenGender/VornamenGender.vbproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/VornamenGender.Demo/VornamenGender.Demo.vbproj" />
+  </Folder>
+</Solution>

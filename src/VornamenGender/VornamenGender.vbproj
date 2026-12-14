@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>VornamenGender</AssemblyName>
+    <RootNamespace>VornamenGender</RootNamespace>
+    <OptionStrict>On</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+
+    <!-- Paketangaben (nur relevant für "Pack" / NuGet) -->
+    <Version>1.0.0</Version>
+    <Description>Geschlecht von Vornamen bestimmen - Portierung von gender.c (c't) nach VB.NET</Description>
+    <PackageLicenseExpression>LGPL-2.1-or-later AND GFDL-1.2-or-later</PackageLicenseExpression>
+    <Copyright>Original: Copyright (c) 2007-2008 Jörg MICHAEL</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Lizenztexte und README ins NuGet-Paket aufnehmen -->
+    <None Include="..\..\LICENSE" Pack="true" PackagePath="" />
+    <None Include="..\..\LICENSE-DATA" Pack="true" PackagePath="" />
+    <None Include="..\..\README.md" Pack="true" PackagePath="" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Namensdaten werden in die DLL eingebettet -->
+    <EmbeddedResource Include="vornamen.json.gz" LogicalName="vornamen.json.gz" />
+  </ItemGroup>
+
+</Project>
