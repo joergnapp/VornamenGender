@@ -9,3 +9,6 @@ obj/
 .vscode/
 *.user
 *.suo
+
+# Ausgaben von release.cmd
+artifacts/
